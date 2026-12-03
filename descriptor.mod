@@ -1,4 +1,4 @@
-version="0.1.0"
+version="0.1.1"
 name="[compatch] SA + NA"
 tags={
 	"1.21 'Florin'"
